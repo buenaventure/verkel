@@ -384,10 +384,10 @@ caniuse-lite@^1.0.30001809:
   resolved "https://registry.yarnpkg.com/caniuse-lite/-/caniuse-lite-1.0.30001809.tgz#e6cf71f14ddfe008f114dd2a846923be3c03a07b"
   integrity sha512-xxWVywk6a6Arlk+hymeycyn/VgqEfLDxupvhH/xiY5SJ/18kmi9o6MiO320DCUzypORHLtvh0I4i04tUhCNHNQ==
 
-chart.js@^4.6.2:
-  version "4.6.2"
-  resolved "https://registry.yarnpkg.com/chart.js/-/chart.js-4.6.2.tgz#f18912826f0b49ca558a5999eedcf0a49640aefe"
-  integrity sha512-xachB+pPHjp0syJi7llUBA1w3kMYl6NF3o7eVrvjnWCT+IB2zMaF2pX5UYDiwbbfsioFEIRnAjreNOMsGj5TIA==
+chart.js@^4.6.3:
+  version "4.6.3"
+  resolved "https://registry.yarnpkg.com/chart.js/-/chart.js-4.6.3.tgz#50bcd26b173fc31dda6221ca6629af58c4e29e4a"
+  integrity sha512-KbF9XJ3USE/eqhh5yNJh5fNIu/yDtVabYaNk2SueG86wpmN4XPAp+EAiOsTMQWdvnhUEDfvqd3RJuM37cWEKXg==
   dependencies:
     "@kurkle/color" "^0.6.6"
 
@@ -422,12 +422,12 @@ commander@^2.20.0:
   resolved "https://registry.yarnpkg.com/commander/-/commander-2.20.3.tgz#fd485e84c03eb4881c20722ba48035e8531aeb33"
   integrity sha512-GpVkmM8vF2vQUkj2LvZmD35JxeJOLCwJ9cUkugyk2nuhbv3+mJvpLYYt+0+USMxE+oj+ey/lJEnhZw75x/OMcQ==
 
-datatables.net-bs5@^3.1, datatables.net-bs5@^3.1.6:
-  version "3.1.6"
-  resolved "https://registry.yarnpkg.com/datatables.net-bs5/-/datatables.net-bs5-3.1.6.tgz#ab4f6f1b4ff5fdc2e6c8440bf6ecb0bcd64df6ad"
-  integrity sha512-1ajIPTG2t7SdKh4ggd1hPtfpjubDDor2V2g3tunQ1fN9VYIQV7hyBQcy1p8DOF5JwXUAAe/iiPRBvNMJaNS9uw==
+datatables.net-bs5@^3.1, datatables.net-bs5@^3.1.8:
+  version "3.1.8"
+  resolved "https://registry.yarnpkg.com/datatables.net-bs5/-/datatables.net-bs5-3.1.8.tgz#a109319d6a830a2af9f6e547a2acfc11a3d015ec"
+  integrity sha512-vLpD+1FP1nPFo+G+kEtRQsCv03LnqbUmz7Fu3DbQFjkLeBa7fhN3H1wh7OkoP3ms0RFVlD4L6mV21JTKLqiExg==
   dependencies:
-    datatables.net "3.1.6"
+    datatables.net "3.1.8"
 
 datatables.net-fixedcolumns-bs5@^6.1.2:
   version "6.1.2"
@@ -459,10 +459,10 @@ datatables.net-fixedheader@5.1.2:
   dependencies:
     datatables.net "^3.1"
 
-datatables.net@3.1.6, datatables.net@^3.1:
-  version "3.1.6"
-  resolved "https://registry.yarnpkg.com/datatables.net/-/datatables.net-3.1.6.tgz#6f2991dfebf03fc35b225d0c284af59c94bc5cfa"
-  integrity sha512-gHQ2TCiDmN7t5FajFAnCiT8AYxLOtmVaDZELedy79mStrRqxJM7yIU/suknM77b5FeqXrHEYDsitAz8jZGJ1Dw==
+datatables.net@3.1.8, datatables.net@^3.1:
+  version "3.1.8"
+  resolved "https://registry.yarnpkg.com/datatables.net/-/datatables.net-3.1.8.tgz#a629caace4274703e79d3ed5c9e60c370b7afeed"
+  integrity sha512-Om8spX39z/egllPF8LMT1nk16b5hKvh+ET3XpBZkKzqlkx9wSh1/wI5qyLR+FlOpAZEBewtBLWbWFKY0k4B+5g==
 
 detect-libc@^2.0.3:
   version "2.1.2"
@@ -641,10 +641,10 @@ require-from-string@^2.0.2:
   resolved "https://registry.yarnpkg.com/require-from-string/-/require-from-string-2.0.2.tgz#89a7fdd938261267318eafe14f9c32e598c36909"
   integrity sha512-Xf0nWe6RseziFMu+Ap9biiUbmplq6S9/p+7w7YXP/JBHhrUDDUhwa+vANyubuqfZWTveU//DYVGsDG7RKL/vEw==
 
-sass@^1.108.2:
-  version "1.108.2"
-  resolved "https://registry.yarnpkg.com/sass/-/sass-1.108.2.tgz#ff9c74eba53c53cf30b248fd042dda543ed909f7"
-  integrity sha512-kugK8djotnG9HQRPTOf36asKYlxg8rWWsNLYHOgWDIVOiZQqlRfKBgF4XXM6kfw146kIDMvm57B4GIkvDSyTzA==
+sass@^1.109.0:
+  version "1.109.0"
+  resolved "https://registry.yarnpkg.com/sass/-/sass-1.109.0.tgz#e071643a0ea6f02124d73354b6e628f66029910d"
+  integrity sha512-tjCm9Z8mutJQqosjpjrupwdUNo47XyH7l4oqvURS/Gyz1WlBeEV+Jo0ZOyhlIZrmFi+2Zz196Sa/bkX8l1lPRw==
   dependencies:
     chokidar "^5.0.0"
     immutable "^5.1.5"
@@ -674,10 +674,10 @@ select2@^4.2.0:
   resolved "https://registry.yarnpkg.com/select2/-/select2-4.2.0.tgz#c98af11f99928ebb14caf9582d07a8f3c33d5e71"
   integrity sha512-wptq1br36O1UHPyXR2QTyqzyCcLUhYy90c+iFNMaotP7raeVAsUQdbHObikYOwC+mHU1hoVFIJwJTagly115TQ==
 
-serialize-javascript@^7.1.4:
-  version "7.1.4"
-  resolved "https://registry.yarnpkg.com/serialize-javascript/-/serialize-javascript-7.1.4.tgz#477af55bdec0d831fa3b209245f673217fd27380"
-  integrity sha512-FqlEuoTq/zRmA4Lg6aOqyH3lCHbUtCB0bmHCeFniX2GBdDqMJM3FwdvEhlE5Pim1dlt2FfBdVPmUNNiGhhKqpw==
+serialize-javascript@^7.1.5:
+  version "7.1.5"
+  resolved "https://registry.yarnpkg.com/serialize-javascript/-/serialize-javascript-7.1.5.tgz#705b6c784c53c6012390b0698f9f874baafd65d3"
+  integrity sha512-8YxzXvpSvNitephSjF3hUd6xaNJJx8IPXFldxorGn38OqGkRzzSjtzoa2R5BD54jZrZ7kIb3df+oeOzWXEQ+bw==
 
 shallow-clone@^3.0.0:
   version "3.0.1"
@@ -731,10 +731,10 @@ terser@^5.51.0:
     commander "^2.20.0"
     source-map-support "~0.5.20"
 
-trix@^2.0.0:
-  version "2.1.19"
-  resolved "https://registry.yarnpkg.com/trix/-/trix-2.1.19.tgz#1eb5dfd44a41e6179df5b0c17fdea13d10ae805d"
-  integrity sha512-E7RA3EOeUiUwNJlrF5onIOkqCA06xUU6GmHOVxXyMnGMValrDK3Ce7uaMVgiVUOvVt4mzUERAHAzD10mxoLpOg==
+trix@^2.1.21:
+  version "2.1.21"
+  resolved "https://registry.yarnpkg.com/trix/-/trix-2.1.21.tgz#d74db336700d9d4d03ebf01f882f1ce8503b0952"
+  integrity sha512-o6HlcQh1xZJ/LRg5+afPvNbIleWhLA50XB+VpnD9IaBLHLABeA4880IUezxe4YZF47Vw52eWDS/fLP0MAMZ1ZA==
   dependencies:
     dompurify "^3.2.5"
 
@@ -758,10 +758,10 @@ watchpack@^2.6.4:
   dependencies:
     graceful-fs "^4.1.2"
 
-webpack-cli@^7.3.1:
-  version "7.3.1"
-  resolved "https://registry.yarnpkg.com/webpack-cli/-/webpack-cli-7.3.1.tgz#039d55cfdd94221802ced7c42084a551c86e1a54"
-  integrity sha512-enXzN0/2fWHX3tP2gpTV6U8/zz5RSbfWjSAc0VXOi0+hOY4ePdHanA+2kxrAC/SX0LHO4fOX5c9G1TdwpvUj/g==
+webpack-cli@^7.3.3:
+  version "7.3.3"
+  resolved "https://registry.yarnpkg.com/webpack-cli/-/webpack-cli-7.3.3.tgz#fd3d8475f9fadeb52020efb6324d36b1b9e6ea9c"
+  integrity sha512-oAceugsrptqM8+nPAfIh0MNBAbdm16PnH/+cOoLn1i9LZZU7jztYiqpcQm+ixlM/8lNCNtUPRdg9hYgLdwklsw==
   dependencies:
     "@discoveryjs/json-ext" "^1.1.0"
     commander "^14.0.3"
