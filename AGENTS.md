@@ -2,7 +2,7 @@
 
 Guidance for coding agents working in this repository.
 
-VerKeL is a single Rails 8 monolith (Ruby 4.0.10, PostgreSQL, Yarn/Webpack + Sass). See `README.md` for the basics; this file covers non-obvious environment and workflow details.
+VerKeL is a single Rails 8 monolith (Ruby 4.0.10, PostgreSQL, Yarn with webpack for JS and esbuild for CSS). See `README.md` for the basics; this file covers non-obvious environment and workflow details.
 
 ## System prerequisites (one-time per machine)
 
@@ -46,7 +46,7 @@ Without Foreman, run all three processes in separate terminals.
 | Lint | `bin/rubocop` (many existing offenses; CI does not run RuboCop) |
 | Tests | `bin/rake spec` (or `bin/rake`, same as CI) after `bin/rails db:schema:load` |
 
-Run the suite via **Rake**, not bare `bin/rspec`. CSS/JS are built by Yarn into gitignored `app/assets/builds/`; `cssbundling-rails` hooks that step onto `test:prepare`, which Rake runs before specs. Direct `bin/rspec` skips the build and request specs that render the layout fail looking for `sassc`.
+Run the suite via **Rake**, not bare `bin/rspec`. CSS/JS are built by Yarn into gitignored `app/assets/builds/`; `cssbundling-rails` hooks that step onto `test:prepare`, which Rake runs before specs. Direct `bin/rspec` skips the build and request specs that render the layout fail because `application.css` is missing.
 
 Tests only need PostgreSQL; they do not need asset watchers running during the suite.
 
