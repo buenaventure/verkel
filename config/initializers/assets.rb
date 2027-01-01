@@ -5,3 +5,10 @@ Rails.application.config.assets.version = '1.0'
 
 # Add additional assets to the asset load path.
 # Rails.application.config.assets.paths << Emoji.images_path
+
+# Not meant to be served: the stylesheets are sources that esbuild bundles into
+# app/assets/builds, the fonts are only embedded into PDFs.
+Rails.application.config.assets.excluded_paths.push(
+  Rails.root.join('app/assets/stylesheets'),
+  Rails.root.join('app/assets/fonts')
+)

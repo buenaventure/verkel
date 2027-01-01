@@ -27,6 +27,7 @@ gem 'ostruct'
 gem 'pg'
 gem 'prawn'
 gem 'prawn-table'
+gem 'propshaft'
 gem 'puma', '~> 8.2'
 gem 'rails', '~> 8.1.0'
 gem 'rails-i18n', '~> 8.1.2'
@@ -34,7 +35,6 @@ gem 'ruby-vips', '~> 2.2'
 gem 'safe_yaml'
 gem 'scenic'
 gem 'simple_form'
-gem 'sprockets-rails'
 gem 'tzinfo-data', platforms: %i[mingw mswin x64_mingw jruby]
 
 # Use Redis adapter to run Action Cable in production

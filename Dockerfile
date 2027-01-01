@@ -30,6 +30,8 @@ RUN yarn install --check-files
 # app & assets
 COPY . ./
 RUN RAILS_ENV=production SECRET_KEY_BASE=0 bundle exec rails assets:precompile
+# Propshaft does not compress; Rails serves the .gz files next to the assets
+RUN find public/assets -type f \( -name '*.js' -o -name '*.css' -o -name '*.svg' \) -exec gzip -k9 {} +
 RUN rm -rf node_modules
 RUN rm -rf tmp/* && mkdir tmp/pids
 RUN rm -rf vendor/bundle/ruby/*/cache
