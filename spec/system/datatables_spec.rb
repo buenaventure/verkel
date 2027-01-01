@@ -2,8 +2,8 @@
 
 require 'rails_helper'
 
-# DataTables and its plugins hang off the jQuery instance that webpack's
-# ProvidePlugin injects. Bumping either side has silently broken that wiring
+# DataTables and its plugins hang off the jQuery instance that esbuild
+# injects (jquery-shim.js). Bumping either side has silently broken that wiring
 # before (see "Fix datatables by pinning jquery to 3.7.1"), and nothing below
 # the browser notices, so these examples drive a real client.
 RSpec.describe 'DataTables' do

@@ -54,7 +54,6 @@ updates:
           - "datatables.net*"
       build-tooling:
         patterns:
-          - "webpack*"
           - "esbuild"
       js-minor-and-patch:
         exclude-patterns:
