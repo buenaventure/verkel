@@ -5,7 +5,6 @@
     "@hotwired/stimulus": "^3.0.1",
     "@hotwired/turbo-rails": "^8.0.0",
     "@popperjs/core": "^2.11.8",
-    "@rails/actioncable": "^8.1.401",
     "@rails/actiontext": "^8.1.401",
     "@rails/activestorage": "^8.1.401",
     "bootstrap": "^5.3.9",
@@ -17,19 +16,15 @@
     "jquery": "^4.1.0",
     "select2": "^4.2.0",
     "select2-bootstrap-5-theme": "^1.3.0",
-    "serialize-javascript": "^7.1.6",
-    "trix": "^2.1.21",
-    "webpack": "^5.114.4",
-    "webpack-cli": "^8.0.0"
+    "trix": "^2.1.21"
   },
   "version": "0.1.0",
   "devDependencies": {},
   "resolutions": {
-    "jquery": "^4.1.0",
-    "serialize-javascript": "^7.1.6"
+    "jquery": "^4.1.0"
   },
   "scripts": {
-    "build": "webpack --config ./webpack.config.js",
+    "build": "esbuild ./app/javascript/application.js --bundle --minify --inject:./app/javascript/jquery-shim.js --outdir=./app/assets/builds",
     "build:css": "esbuild ./app/assets/stylesheets/application.bundle.css --bundle --minify --outfile=./app/assets/builds/application.css"
   }
 }

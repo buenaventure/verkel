@@ -2,7 +2,7 @@
 
 require 'rails_helper'
 
-# select2 hangs off the jQuery instance webpack's ProvidePlugin injects, the
+# select2 hangs off the jQuery instance esbuild injects (jquery-shim.js), the
 # same wiring DataTables depends on, so a jQuery or select2 bump that breaks it
 # would otherwise only show up in production.
 RSpec.describe 'select2' do

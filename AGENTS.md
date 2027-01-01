@@ -2,7 +2,7 @@
 
 Guidance for coding agents working in this repository.
 
-VerKeL is a single Rails 8 monolith (Ruby 4.0.10, PostgreSQL, Yarn with webpack for JS and esbuild for CSS). See `README.md` for the basics; this file covers non-obvious environment and workflow details.
+VerKeL is a single Rails 8 monolith (Ruby 4.0.10, PostgreSQL, Yarn with esbuild for JS and CSS). See `README.md` for the basics; this file covers non-obvious environment and workflow details.
 
 ## System prerequisites (one-time per machine)
 
