@@ -59,7 +59,7 @@ group :development do
   gem 'rubocop-rails', require: false
   gem 'rubocop-rspec', require: false
   gem 'rubocop-rspec_rails', require: false
-  gem 'solargraph'
+  gem 'solargraph', require: false
   gem 'spring'
   gem 'web-console', '>= 4.1.0'
 end
