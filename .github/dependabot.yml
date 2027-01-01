@@ -55,7 +55,7 @@ updates:
       build-tooling:
         patterns:
           - "webpack*"
-          - "sass"
+          - "esbuild"
       js-minor-and-patch:
         exclude-patterns:
           - "@rails/*"

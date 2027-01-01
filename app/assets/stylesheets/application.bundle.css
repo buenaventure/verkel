@@ -1,0 +1,34 @@
+/*
+ * Entry point for `yarn build:css`, which bundles this file into
+ * app/assets/builds/application.css.
+ */
+@import 'bootstrap/dist/css/bootstrap.css';
+@import './actiontext.css';
+@import 'datatables.net-bs5/css/dataTables.bootstrap5.css';
+@import 'select2/dist/css/select2.css';
+@import 'select2-bootstrap-5-theme/dist/select2-bootstrap-5-theme.css';
+
+.breadcrumb {
+  --bs-breadcrumb-padding-y: 0.75rem;
+  --bs-breadcrumb-padding-x: 1rem;
+  --bs-breadcrumb-bg: #e9ecef;
+  --bs-breadcrumb-border-radius: 0.25rem;
+}
+
+/* instance name stacked above the app name */
+.navbar-brand-instance {
+  display: flex;
+  flex-direction: column;
+  padding-top: 0;
+  padding-bottom: 0;
+  line-height: 1.1;
+}
+
+.navbar-brand-instance-app {
+  font-size: 0.7em;
+  opacity: 0.6;
+}
+
+main {
+  margin-top: 30px; /* accommodate the navbar */
+}
