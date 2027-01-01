@@ -6,6 +6,7 @@ RUN apk --update --no-cache add \
     build-base \
     gcc \
     git \
+    linux-headers \
     make \
     postgresql-client \
     postgresql-dev \
