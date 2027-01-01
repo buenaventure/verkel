@@ -4,6 +4,13 @@ module Calculatable
   MODEL_DEPENDENCIES = [].freeze
   CALCULATION_DEPENDENCIES = [].freeze
 
+  # Every loaded class that includes this concern.
+  def self.classes
+    @classes ||= []
+  end
+
+  included { Calculatable.classes << self }
+
   class_methods do
     def calculate
       Calculation.transaction do

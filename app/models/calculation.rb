@@ -14,9 +14,7 @@ class Calculation < ApplicationRecord
 
     def calculatable_models
       load_models
-      Object.descendants.select do
-        it.included_modules.include?(Calculatable)
-      end
+      Calculatable.classes
     end
 
     def load_models
